@@ -4,69 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Сюзі — контакти</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Контакти ✉️</h1>
-        <nav>
-            <a href="../index.html">Головна</a> |
-            <a href="gallery.html">Галерея</a> |
-            <a href="contact.html">Контакти</a>
+    <header id="top" class="site-header">
+        <h1 class="site-title">Контакти ✉️</h1>
+        <nav class="nav">
+            <a class="nav-link" href="../index.html">Головна</a>
+            <a class="nav-link" href="gallery.html">Галерея</a>
+            <a class="nav-link active" href="contact.html">Контакти</a>
         </nav>
-        <hr>
     </header>
 
-    <main>
-        <section>
-            <p>
+    <main class="container">
+        <section id="intro" class="card">
+            <p class="text">
                 Сама я поки не вмію користуватися телефоном 🐶,
                 тому всі питання — до моєї хазяйки.
             </p>
         </section>
 
-        <section>
-            <h2>Як зв'язатися</h2>
-            <ul>
-                <li><strong>Email:</strong> <a href="mailto:suzi@example.com">suzi@example.com</a></li>
-                <li><strong>Телефон:</strong> <a href="tel:+34000000000">+34 000 000 000</a></li>
-                <li><strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank">@suzi_papillon</a></li>
-            </ul>
-        </section>
+        <div class="columns">
+            <section id="contacts" class="card">
+                <h2 class="section-title">Як зв'язатися</h2>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> <a class="contact-link" href="mailto:suzi@example.com">suzi@example.com</a></li>
+                    <li><strong>Телефон:</strong> <a class="contact-link" href="tel:+34000000000">+34 000 000 000</a></li>
+                    <li><strong>Instagram:</strong> <a class="contact-link" href="https://www.instagram.com/" target="_blank">@suzi_papillon</a></li>
+                </ul>
+            </section>
 
-        <section>
-            <h2>Де мене знайти</h2>
-            <address>
-                Валенсія, Іспанія<br>
-                Найчастіше — на пляжі біля моря 🌊
-            </address>
-        </section>
+            <section id="location" class="card">
+                <h2 class="section-title">Де мене знайти</h2>
+                <address class="address">
+                    Валенсія, Іспанія<br>
+                    Найчастіше — на пляжі біля моря 🌊
+                </address>
+            </section>
+        </div>
 
-        <section>
-            <h2>Написати повідомлення</h2>
-            <form action="#">
-                <p>
-                    <label for="name">Ваше ім'я:</label><br>
-                    <input type="text" id="name" name="name" placeholder="Ім'я">
+        <section id="feedback" class="card">
+            <h2 class="section-title">Написати повідомлення</h2>
+            <form id="contact-form" class="form" action="#">
+                <p class="form-row">
+                    <label class="form-label" for="name">Ваше ім'я:</label>
+                    <input class="form-input" type="text" id="name" name="name" placeholder="Ім'я">
                 </p>
-                <p>
-                    <label for="email">Email:</label><br>
-                    <input type="email" id="email" name="email" placeholder="you@example.com">
+                <p class="form-row">
+                    <label class="form-label" for="email">Email:</label>
+                    <input class="form-input" type="email" id="email" name="email" placeholder="you@example.com">
                 </p>
-                <p>
-                    <label for="message">Повідомлення:</label><br>
-                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Привіт, Сюзі!"></textarea>
+                <p class="form-row">
+                    <label class="form-label" for="message">Повідомлення:</label>
+                    <textarea class="form-input" id="message" name="message" rows="5" placeholder="Привіт, Сюзі!"></textarea>
                 </p>
-                <p>
-                    <button type="submit">Надіслати</button>
+                <p class="form-row">
+                    <button class="btn" type="submit">Надіслати</button>
                 </p>
             </form>
         </section>
     </main>
 
-    <footer>
-        <hr>
-        <p><a href="../index.html">← Повернутися на головну</a></p>
-        <p><small>&copy; 2026 Сюзі та її родина</small></p>
+    <footer class="site-footer">
+        <p><a class="footer-link" href="../index.html">← Повернутися на головну</a></p>
+        <p class="copyright"><small>&copy; 2026 Сюзі та її родина</small></p>
     </footer>
 </body>
 </html>

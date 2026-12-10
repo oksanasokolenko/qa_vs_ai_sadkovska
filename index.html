@@ -4,101 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Сюзі — головна</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <h1>Сюзі 🐾</h1>
-        <p><em>Маленька собачка з великими вушками та великим серцем</em></p>
-        <nav>
-            <a href="index.html">Головна</a> |
-            <a href="pages/gallery.html">Галерея</a> |
-            <a href="pages/contact.html">Контакти</a>
+    <header id="top" class="site-header">
+        <h1 class="site-title">Сюзі 🐾</h1>
+        <p class="site-subtitle"><em>Маленька собачка з великими вушками та великим серцем</em></p>
+        <nav class="nav">
+            <a class="nav-link active" href="index.html">Головна</a>
+            <a class="nav-link" href="pages/gallery.html">Галерея</a>
+            <a class="nav-link" href="pages/contact.html">Контакти</a>
         </nav>
-        <hr>
     </header>
 
-    <main>
-        <section>
-            <img src="photo/suzi-main.jpg" alt="Сюзі сидить на кам'яному парапеті біля моря у Валенсії" width="350">
+    <main class="container">
+        <section id="hero" class="hero">
+            <img class="hero-photo" src="photo/suzi-main.jpg" alt="Сюзі сидить на кам'яному парапеті біля моря у Валенсії">
+
+            <div class="card hero-info">
+                <h2 class="section-title">Коротко про мене</h2>
+                <table id="info-table" class="info-table">
+                    <tr>
+                        <th>Ім'я</th>
+                        <td>Сюзі</td>
+                    </tr>
+                    <tr>
+                        <th>Вік</th>
+                        <td>2,5 роки</td>
+                    </tr>
+                    <tr>
+                        <th>Порода</th>
+                        <td>Папійон (континентальний той-спанієль)</td>
+                    </tr>
+                    <tr>
+                        <th>Забарвлення</th>
+                        <td>Біле з чорним</td>
+                    </tr>
+                    <tr>
+                        <th>Батьківщина</th>
+                        <td>Полтава, Україна 🇺🇦</td>
+                    </tr>
+                    <tr>
+                        <th>Зараз живу</th>
+                        <td>Валенсія, Іспанія 🇪🇸</td>
+                    </tr>
+                </table>
+            </div>
         </section>
 
-        <section>
-            <h2>Коротко про мене</h2>
-            <table border="1" cellpadding="6">
-                <tr>
-                    <th>Ім'я</th>
-                    <td>Сюзі</td>
-                </tr>
-                <tr>
-                    <th>Вік</th>
-                    <td>2,5 роки</td>
-                </tr>
-                <tr>
-                    <th>Порода</th>
-                    <td>Папійон (континентальний той-спанієль)</td>
-                </tr>
-                <tr>
-                    <th>Забарвлення</th>
-                    <td>Біле з чорним</td>
-                </tr>
-                <tr>
-                    <th>Батьківщина</th>
-                    <td>Полтава, Україна 🇺🇦</td>
-                </tr>
-                <tr>
-                    <th>Зараз живу</th>
-                    <td>Валенсія, Іспанія 🇪🇸</td>
-                </tr>
-            </table>
-        </section>
-
-        <section>
-            <h2>Моя історія</h2>
-            <p>
-                Я народилася в <strong>Полтаві</strong>, в Україні. Минулого року моя хазяйка забрала мене
-                від заводчиці вже дорослою, і з того часу в мене є <strong>своя улюблена родина</strong>.
+        <section id="story" class="card">
+            <h2 class="section-title">Моя історія</h2>
+            <p class="text">
+                Я народилася в <strong class="highlight">Полтаві</strong>, в Україні. Минулого року моя хазяйка забрала мене
+                від заводчиці вже дорослою, і з того часу в мене є <strong class="highlight">своя улюблена родина</strong>.
             </p>
-            <p>
-                Тепер я живу в сонячній <strong>Валенсії</strong>, в Іспанії, зовсім поруч із морем.
+            <p class="text">
+                Тепер я живу в сонячній <strong class="highlight">Валенсії</strong>, в Іспанії, зовсім поруч із морем.
             </p>
         </section>
 
-        <section>
-            <h2>Мої «навички»</h2>
-            <ul>
-                <li>Професійно копаю пісок на пляжі 🏖️</li>
-                <li>Довго гуляю вздовж моря і не втомлююсь</li>
-                <li>Граюся з моїм найкращим другом — 7-річним сином хазяйки</li>
-                <li>Вмію гріти коліна, коли хтось працює за ноутбуком 💻</li>
-                <li>Позую для фото (навіть у святковому ковпачку 🎉)</li>
-            </ul>
-        </section>
+        <div class="columns">
+            <section id="skills" class="card">
+                <h2 class="section-title">Мої «навички»</h2>
+                <ul class="list">
+                    <li>Професійно копаю пісок на пляжі 🏖️</li>
+                    <li>Довго гуляю вздовж моря і не втомлююсь</li>
+                    <li>Граюся з моїм найкращим другом — 7-річним сином хазяйки</li>
+                    <li>Вмію гріти коліна, коли хтось працює за ноутбуком 💻</li>
+                    <li>Позую для фото (навіть у святковому ковпачку 🎉)</li>
+                </ul>
+            </section>
 
-        <section>
-            <h2>Мій ідеальний день</h2>
-            <ol>
-                <li>Ранкова прогулянка вздовж моря</li>
-                <li>Копання піску на пляжі</li>
-                <li>Ігри з моїм маленьким другом</li>
-                <li>Обійми з родиною на дивані</li>
-            </ol>
-        </section>
+            <section id="perfect-day" class="card">
+                <h2 class="section-title">Мій ідеальний день</h2>
+                <ol class="list list-numbered">
+                    <li>Ранкова прогулянка вздовж моря</li>
+                    <li>Копання піску на пляжі</li>
+                    <li>Ігри з моїм маленьким другом</li>
+                    <li>Обійми з родиною на дивані</li>
+                </ol>
+            </section>
+        </div>
 
-        <section>
-            <blockquote>
+        <section id="quote">
+            <blockquote class="quote">
                 <p>«Найкраще місце у світі — там, де моя родина. А якщо поруч ще й море — взагалі ідеально!»</p>
-                <footer>— Сюзі</footer>
+                <footer class="quote-author">— Сюзі</footer>
             </blockquote>
         </section>
     </main>
 
-    <footer>
-        <hr>
+    <footer class="site-footer">
         <p>
-            Більше фото — у <a href="pages/gallery.html">галереї</a>.
-            Написати моїй хазяйці — на сторінці <a href="pages/contact.html">контактів</a>.
+            Більше фото — у <a class="footer-link" href="pages/gallery.html">галереї</a>.
+            Написати моїй хазяйці — на сторінці <a class="footer-link" href="pages/contact.html">контактів</a>.
         </p>
-        <p><small>&copy; 2026 Сюзі та її родина</small></p>
+        <p class="copyright"><small>&copy; 2026 Сюзі та її родина</small></p>
     </footer>
 </body>
 </html>

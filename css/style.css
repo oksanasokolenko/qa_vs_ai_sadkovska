@@ -1,0 +1,338 @@
+/* =========================================
+   Стилі сайту про Сюзі
+   Тема: море та пісок Валенсії
+   ========================================= */
+
+/* ---------- Загальні стилі ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #2b3a4a;
+    background-color: #fbf6ec; /* колір піску */
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #1f6f9c;
+}
+
+a:hover {
+    color: #e0703a;
+}
+
+/* ---------- Шапка ---------- */
+.site-header {
+    padding: 40px 20px 0;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(180deg, #1f6f9c 0%, #3fa7c9 100%); /* колір моря */
+}
+
+.site-title {
+    margin: 0;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+.site-subtitle {
+    margin: 8px 0 24px;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* ---------- Меню ---------- */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding-bottom: 16px;
+}
+
+.nav-link {
+    padding: 10px 22px;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid #ffffff;
+    border-radius: 30px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #1f6f9c;
+    background-color: #ffffff;
+}
+
+/* ---------- Основний контейнер ---------- */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 32px 20px;
+}
+
+/* ---------- Картки ---------- */
+.card {
+    margin-bottom: 24px;
+    padding: 24px 28px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(31, 111, 156, 0.12);
+}
+
+.section-title {
+    margin-top: 0;
+    color: #1f6f9c;
+    font-size: 26px;
+    border-bottom: 3px solid #f2c879;
+    padding-bottom: 6px;
+}
+
+.text {
+    margin: 0 0 12px;
+}
+
+.highlight {
+    color: #e0703a;
+}
+
+/* ---------- Головний блок з фото ---------- */
+.hero {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.hero-photo {
+    width: 40%;
+    max-width: 360px;
+    border-radius: 16px;
+    border: 6px solid #ffffff;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.hero-info {
+    flex: 1;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+/* ---------- Таблиця ---------- */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.info-table th,
+.info-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e6eef3;
+}
+
+.info-table th {
+    width: 40%;
+    color: #1f6f9c;
+}
+
+.info-table tr:nth-child(even) {
+    background-color: #f3f9fc;
+}
+
+/* ---------- Дві колонки ---------- */
+.columns {
+    display: flex;
+    gap: 24px;
+}
+
+.columns .card {
+    flex: 1;
+}
+
+/* ---------- Списки ---------- */
+.list {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.list li {
+    margin-bottom: 8px;
+}
+
+.list-numbered li::marker {
+    color: #e0703a;
+    font-weight: bold;
+}
+
+/* ---------- Цитата ---------- */
+.quote {
+    margin: 0;
+    padding: 24px 32px;
+    font-size: 20px;
+    font-style: italic;
+    background-color: #fff4dc;
+    border-left: 6px solid #f2c879;
+    border-radius: 0 16px 16px 0;
+}
+
+.quote p {
+    margin: 0 0 8px;
+}
+
+.quote-author {
+    text-align: right;
+    font-weight: bold;
+    color: #e0703a;
+}
+
+/* ---------- Галерея ---------- */
+.gallery-section {
+    margin-bottom: 40px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.photo-card {
+    width: calc(50% - 10px);
+    margin: 0;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(31, 111, 156, 0.12);
+    transition: transform 0.3s;
+}
+
+.photo-card:hover {
+    transform: scale(1.03);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.photo-card figcaption {
+    padding: 12px 16px;
+    text-align: center;
+    color: #2b3a4a;
+}
+
+/* ---------- Контакти ---------- */
+.contact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.contact-list li {
+    margin-bottom: 10px;
+}
+
+.address {
+    font-style: normal;
+}
+
+/* ---------- Форма ---------- */
+.form-row {
+    margin: 0 0 16px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 16px;
+    border: 2px solid #d6e4ec;
+    border-radius: 10px;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #3fa7c9;
+}
+
+.btn {
+    padding: 12px 32px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #e0703a;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #c75a26;
+}
+
+/* ---------- Підвал ---------- */
+.site-footer {
+    padding: 24px 20px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #1f6f9c;
+}
+
+.site-footer p {
+    margin: 4px 0;
+}
+
+.footer-link {
+    color: #f2c879;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+}
+
+.copyright {
+    opacity: 0.8;
+}
+
+/* ---------- Мобільна версія ---------- */
+@media (max-width: 700px) {
+    .site-title {
+        font-size: 34px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+    }
+
+    .hero,
+    .columns {
+        flex-direction: column;
+    }
+
+    .hero-photo {
+        width: 100%;
+    }
+
+    .photo-card {
+        width: 100%;
+    }
+}
