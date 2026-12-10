@@ -4,12 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Сюзі — головна</title>
+    <!-- Спосіб 1: зовнішній файл стилів -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Спосіб 2: внутрішні стилі (тільки для цієї сторінки) -->
+    <style>
+        .site-title {
+            text-shadow: 3px 3px 0 #1a5a80;
+        }
+
+        #info-table th {
+            white-space: nowrap;
+        }
+
+        #info-table th::before {
+            content: "🐾 ";
+        }
+
+        #story {
+            border-left: 6px solid #3fa7c9;
+        }
+    </style>
 </head>
 <body>
     <header id="top" class="site-header">
         <h1 class="site-title">Сюзі 🐾</h1>
-        <p class="site-subtitle"><em>Маленька собачка з великими вушками та великим серцем</em></p>
+        <!-- Спосіб 3: вбудований стиль прямо в тезі -->
+        <p class="site-subtitle" style="color: #fff4dc; font-size: 22px;"><em>Маленька собачка з великими вушками та великим серцем</em></p>
         <nav class="nav">
             <a class="nav-link active" href="index.html">Головна</a>
             <a class="nav-link" href="pages/gallery.html">Галерея</a>
@@ -89,7 +110,7 @@
         <section id="quote">
             <blockquote class="quote">
                 <p>«Найкраще місце у світі — там, де моя родина. А якщо поруч ще й море — взагалі ідеально!»</p>
-                <footer class="quote-author">— Сюзі</footer>
+                <footer class="quote-author" style="font-size: 24px; font-style: normal;">— Сюзі 🐶</footer>
             </blockquote>
         </section>
     </main>

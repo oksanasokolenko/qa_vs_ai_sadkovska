@@ -4,7 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Сюзі — контакти</title>
+    <!-- Спосіб 1: зовнішній файл стилів -->
     <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Спосіб 2: внутрішні стилі (тільки для цієї сторінки) -->
+    <style>
+        #feedback {
+            border-top: 6px solid #f2c879;
+        }
+
+        .address {
+            font-size: 19px;
+            line-height: 1.8;
+        }
+
+        .contact-list strong {
+            color: #1f6f9c;
+        }
+    </style>
 </head>
 <body>
     <header id="top" class="site-header">
@@ -18,7 +35,8 @@
 
     <main class="container">
         <section id="intro" class="card">
-            <p class="text">
+            <!-- Спосіб 3: вбудований стиль прямо в тезі -->
+            <p class="text" style="text-align: center; font-size: 19px;">
                 Сама я поки не вмію користуватися телефоном 🐶,
                 тому всі питання — до моєї хазяйки.
             </p>
@@ -59,7 +77,7 @@
                     <textarea class="form-input" id="message" name="message" rows="5" placeholder="Привіт, Сюзі!"></textarea>
                 </p>
                 <p class="form-row">
-                    <button class="btn" type="submit">Надіслати</button>
+                    <button class="btn" type="submit" style="letter-spacing: 1px; text-transform: uppercase;">Надіслати</button>
                 </p>
             </form>
         </section>

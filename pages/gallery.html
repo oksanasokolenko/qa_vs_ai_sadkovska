@@ -4,7 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Сюзі — галерея</title>
+    <!-- Спосіб 1: зовнішній файл стилів -->
     <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Спосіб 2: внутрішні стилі (тільки для цієї сторінки) -->
+    <style>
+        .photo-card figcaption {
+            font-style: italic;
+        }
+
+        #home .section-title {
+            color: #e0703a;
+        }
+
+        .photo-card:hover {
+            box-shadow: 0 8px 24px rgba(224, 112, 58, 0.35);
+        }
+    </style>
 </head>
 <body>
     <header id="top" class="site-header">
@@ -52,7 +68,8 @@
             <div class="gallery">
                 <figure class="photo-card">
                     <img src="../photo/suzi-birthday.jpg" alt="Сюзі у святковому ковпачку зі свічкою у вигляді цифри 2">
-                    <figcaption>Мій день народження — мені 2 роки! 🎉</figcaption>
+                    <!-- Спосіб 3: вбудований стиль прямо в тезі -->
+                    <figcaption style="color: #e0703a; font-weight: bold; background-color: #fff4dc;">Мій день народження — мені 2 роки! 🎉</figcaption>
                 </figure>
 
                 <figure class="photo-card">
